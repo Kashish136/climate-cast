@@ -1,0 +1,90 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Default background */
+body {
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 1s ease-in-out;
+  background: linear-gradient(to top right, #b8c8c9, #a3c2f0); /* default sky blue */
+}
+
+.app {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  backdrop-filter: blur(10px);
+  width: 350px;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-box input {
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 70%;
+  font-size: 1rem;
+}
+
+.search-box button {
+  padding: 10px 15px;
+  border-radius: 10px;
+  border: none;
+  background: #4facfe;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #00f2fe;
+}
+
+.weather-info {
+  font-size: 1.2rem;
+  color: #181718;
+  line-height: 1.6;
+}
+
+/* Background themes */
+.sunny {
+  background: linear-gradient(to top right, #fddb92, #d1fdff);
+}
+
+.rainy {
+  background: linear-gradient(to top right, #4facfe, #00f2fe);
+}
+
+.snowy {
+  background: linear-gradient(to top right, #e0eafc, #cfdef3);
+}
+
+.cold {
+  background: linear-gradient(to top right, #83a4d4, #b6fbff);
+}
+
+.hot {
+  background: linear-gradient(to top right, #ff9966, #ff5e62);
+}
